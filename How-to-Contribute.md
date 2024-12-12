@@ -21,10 +21,7 @@ Bustups need to be 2048 x 2048. On top of this
 I will also post the Makoto images below so you can download them for reference. 
 
 ![https://github.com/MadMax1960/Femc-Reloaded-Wiki-Pics/blob/main/T_BU_PC0001_PoseA_C000.png?raw=true](https://github.com/MadMax1960/Femc-Reloaded-Wiki-Pics/blob/main/T_BU_PC0001_PoseA_C000.png?raw=true)
-![https://github.com/MadMax1960/Femc-Reloaded-Wiki-Pics/blob/main/T_BU_PC0001_F00_C900_M1.png?raw=true](https://github.com/MadMax1960/Femc-Reloaded-Wiki-Pics/blob/main/T_BU_PC0001_F00_C900_M1.png?raw=true)
-![https://github.com/MadMax1960/Femc-Reloaded-Wiki-Pics/blob/main/T_BU_PC0001_F00_C900_E3.png?raw=true](https://github.com/MadMax1960/Femc-Reloaded-Wiki-Pics/blob/main/T_BU_PC0001_F00_C900_E3.png?raw=true)
-![https://github.com/MadMax1960/Femc-Reloaded-Wiki-Pics/blob/main/T_BU_PC0001_F00_C900_E2.png?raw=true](https://github.com/MadMax1960/Femc-Reloaded-Wiki-Pics/blob/main/T_BU_PC0001_F00_C900_E2.png?raw=true)
-![https://github.com/MadMax1960/Femc-Reloaded-Wiki-Pics/blob/main/T_BU_PC0001_F00_C900_E1.png?raw=true](https://github.com/MadMax1960/Femc-Reloaded-Wiki-Pics/blob/main/T_BU_PC0001_F00_C900_E1.png?raw=true)
+![https://github.com/MadMax1960/Femc-Reloaded-Wiki-Pics/blob/main/T_BU_PC0001_F00_C900_M1.png?raw=true](https://github.com/MadMax1960/Femc-Reloaded-Wiki-Pics/blob/main/T_BU_PC0001_F00_C900_M1.png?raw=true)![https://github.com/MadMax1960/Femc-Reloaded-Wiki-Pics/blob/main/T_BU_PC0001_F00_C900_E3.png?raw=true](https://github.com/MadMax1960/Femc-Reloaded-Wiki-Pics/blob/main/T_BU_PC0001_F00_C900_E3.png?raw=true)![https://github.com/MadMax1960/Femc-Reloaded-Wiki-Pics/blob/main/T_BU_PC0001_F00_C900_E2.png?raw=true](https://github.com/MadMax1960/Femc-Reloaded-Wiki-Pics/blob/main/T_BU_PC0001_F00_C900_E2.png?raw=true)![https://github.com/MadMax1960/Femc-Reloaded-Wiki-Pics/blob/main/T_BU_PC0001_F00_C900_E1.png?raw=true](https://github.com/MadMax1960/Femc-Reloaded-Wiki-Pics/blob/main/T_BU_PC0001_F00_C900_E1.png?raw=true)
 
 I will eventually add on how to put these in game yourself, and add your bustup to the github, however for now just ask in the discord or dm if you have trouble!
 
