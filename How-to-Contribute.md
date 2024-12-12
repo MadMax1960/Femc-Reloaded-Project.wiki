@@ -38,6 +38,8 @@ Costumes entirely depend on [Costume Framework](https://github.com/RyoTune/P3R.C
 Costumes are placed inside `Content/Costumes/Player`. 
 ![ballscf3](https://github.com/MadMax1960/Femc-Reloaded-Wiki-Pics/blob/main/Screenshot_943.png)
 
+Putting your costumes in here, baking them, then extracting them, will let you throw them in an r2 mod. You can even submit a pull request 
+
 ### How to Make Costumes
 
 Use Yukari as a base, use costume framework, but gomen this is a wip
