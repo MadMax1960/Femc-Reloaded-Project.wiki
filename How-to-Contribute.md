@@ -35,8 +35,8 @@ Costumes entirely depend on [Costume Framework](https://github.com/RyoTune/P3R.C
 Costumes are placed inside `Content/Costumes/Player`. 
 ![ballscf3](https://github.com/MadMax1960/Femc-Reloaded-Wiki-Pics/blob/main/Screenshot_943.png)
 
-Putting your costumes in here, baking them, then extracting them, will let you throw them in an r2 mod. You can even submit a pull request 
+Putting your costumes in here, baking them, then extracting them, will let you throw them in an r2 mod. You can even submit a pull request to have them included in the mod! Though, we do have a bit of a standard as for what costumes will be included. This is purely because costumes take up quite a bit of room due to texture sizes most of the time. However, don't let that discourage you! Worse case scenario you make your own mod with Femc Reloaded set as a dependency on gamebanana! 
 
 ### How to Make Costumes
 
-Use Yukari as a base, use costume framework, but gomen this is a wip
+Making costumes is pretty simple. If you need Femc assets, get them from the [raw files](https://github.com/MadMax1960/Femc-Reloaded-Project/tree/main/raw%20files) folder of the repo. Usually though people will be slapping outfits over Femc without really using her assets. Bodies, Faces, and Hair are all separated in P3R. This means all you really need is a body if you're just doing a costume. Femc uses Yukari as a base, so you need to use Yukari's models as a base. Don't use Femc as a base unless you're reusing some cloth assets or something. Use Yukari as that saves you from alot of issues. 
