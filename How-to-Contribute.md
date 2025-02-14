@@ -38,6 +38,9 @@ I will eventually add on how to put these in game yourself, and add your bustup 
 ## Cutin Movie
 ![Cutin Movie ArtChart](https://raw.githubusercontent.com/raycopper/Femc-Reloaded-Wiki-Pics/refs/heads/main/TheArtChart/Cutin.png)
 
+The bubbles bg and effects have been recreated by Neptune & PatmanXD
+And is available [here](https://docs.google.com/document/d/1HFKZwFCzBbQFWEIb0kVomI_uZLx70UK-2uLYMuqCWRQ/edit?tab=t.0)
+
 ## Party Panel
 ![Party Panel ArtChart](https://github.com/raycopper/Femc-Reloaded-Wiki-Pics/blob/main/TheArtChart/PartyPanel.png?raw=true)
 
