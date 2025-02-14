@@ -9,6 +9,7 @@ Gomen this is a wip
 ## Bustups
 
 Bustups are something alot of people contribute and it's always awesome to have more options! 
+![Bustup ArtChart](https://raw.githubusercontent.com/raycopper/Femc-Reloaded-Wiki-Pics/refs/heads/main/TheArtChart/Bustup.png)
 
 ### How to Make Bustups
 
@@ -24,6 +25,27 @@ I will also post the Makoto images below so you can download them for reference.
 ![https://github.com/MadMax1960/Femc-Reloaded-Wiki-Pics/blob/main/T_BU_PC0001_F00_C900_M1.png?raw=true](https://github.com/MadMax1960/Femc-Reloaded-Wiki-Pics/blob/main/T_BU_PC0001_F00_C900_M1.png?raw=true)![https://github.com/MadMax1960/Femc-Reloaded-Wiki-Pics/blob/main/T_BU_PC0001_F00_C900_E3.png?raw=true](https://github.com/MadMax1960/Femc-Reloaded-Wiki-Pics/blob/main/T_BU_PC0001_F00_C900_E3.png?raw=true)![https://github.com/MadMax1960/Femc-Reloaded-Wiki-Pics/blob/main/T_BU_PC0001_F00_C900_E2.png?raw=true](https://github.com/MadMax1960/Femc-Reloaded-Wiki-Pics/blob/main/T_BU_PC0001_F00_C900_E2.png?raw=true)![https://github.com/MadMax1960/Femc-Reloaded-Wiki-Pics/blob/main/T_BU_PC0001_F00_C900_E1.png?raw=true](https://github.com/MadMax1960/Femc-Reloaded-Wiki-Pics/blob/main/T_BU_PC0001_F00_C900_E1.png?raw=true)
 
 I will eventually add on how to put these in game yourself, and add your bustup to the github, however for now just ask in the discord or dm if you have trouble!
+
+## All out attack (AoA)
+![AoA ArtChart](https://raw.githubusercontent.com/raycopper/Femc-Reloaded-Wiki-Pics/refs/heads/main/TheArtChart/AoA.png) 
+
+## Glass Shard
+![Glass Shard ArtChart](https://raw.githubusercontent.com/raycopper/Femc-Reloaded-Wiki-Pics/refs/heads/main/TheArtChart/GlassShard.png)
+
+## Level Up
+![Level Up ArtChart](https://raw.githubusercontent.com/raycopper/Femc-Reloaded-Wiki-Pics/refs/heads/main/TheArtChart/LevelUp.png)
+
+## Cutin Movie
+![Cutin Movie ArtChart](https://raw.githubusercontent.com/raycopper/Femc-Reloaded-Wiki-Pics/refs/heads/main/TheArtChart/Cutin.png)
+
+## Party Panel
+![Party Panel ArtChart](https://github.com/raycopper/Femc-Reloaded-Wiki-Pics/blob/main/TheArtChart/PartyPanel.png?raw=true)
+
+## Group Photos
+![GroupPhotos ArtChart](https://github.com/raycopper/Femc-Reloaded-Wiki-Pics/blob/main/TheArtChart/GroupPhotos.png?raw=true)
+
+## NPC Bustups
+![NPC Bustups ArtChart](https://github.com/raycopper/Femc-Reloaded-Wiki-Pics/blob/main/TheArtChart/NPCBustup.png?raw=true)
 
 ## Costumes 
 
