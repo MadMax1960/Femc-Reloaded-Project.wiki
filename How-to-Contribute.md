@@ -2,6 +2,8 @@
 
 We get a lot of questions about contributions just to get things instantly out of the way in case you didn't read description. We take **all** contributions! It's possible to do options, which is what we do! The only things that might not be included in main mod is like p3p's opening upscaled because it's 300mb. This also might limit at some 3d options due to bloat, but obviously we will help out in the discord and will link your addon in the femc config app when it's setup! 
 
+For inspiration and reference images, Please check out all the work people have made so far [here](https://github.com/MadMax1960/Femc-Reloaded-Raw-Files/tree/master/Femc-Reloaded-Raw-Files)
+
 ## How to Submit Files to The Github
 
 Gomen this is a wip
