@@ -20,8 +20,8 @@ If you would like to draw and contribute art for the mod, create an outfit for F
 Please check out the [How to Contribute](https://github.com/MadMax1960/Femc-Reloaded-Project/wiki/How-to-Contribute) page for how and what can be put in the game. We strive to include all contributions as additional options in the mod!
 
 You can help by translating the mod into different languages.
-Please check out the threads in #text-assets in our Discord.
+Please check out the threads in #text-assets in our [Discord](https://discord.gg/femc).
 
-We're working on making new animations for femc, If you like doing character animation, please check out the pins in ⁠#anim-assets in our Discord.
+We're working on making new animations for femc, If you like doing character animation, please check out the pins in ⁠#anim-assets in our [Discord](https://discord.gg/femc).
 
 If you are a wizard at Unreal Engine, You can help us figure out event editing in ⁠#event-editing in our [Discord](https://discord.gg/femc).
