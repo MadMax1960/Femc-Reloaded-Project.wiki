@@ -24,4 +24,4 @@ Please check out the threads in #text-assets in our Discord.
 
 We're working on making new animations for femc, If you like doing character animation, please check out the pins in ⁠#anim-assets in our Discord.
 
-If you are a wizard at Unreal Engine, You can help us figure out event editing in ⁠#event-editing in our Discord.
+If you are a wizard at Unreal Engine, You can help us figure out event editing in ⁠#event-editing in our [Discord](https://discord.gg/femc).
