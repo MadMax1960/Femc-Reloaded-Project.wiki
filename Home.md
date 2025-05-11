@@ -3,9 +3,9 @@
 ![Welcome to the FeMC Reload Project wiki!](https://github.com/Neptune-NPN013/Femc-Reloaded-Project/blob/main/img/Welcome%20to%20the%20FeMC%20Reload%20Project%20Wiki.png)
 
 ![Section Links (click to view)](https://github.com/Neptune-NPN013/Femc-Reloaded-Project/blob/main/img/Section%20Links%20(Click%20to%20View).png)
-[![How to Contribute](https://github.com/Neptune-NPN013/Femc-Reloaded-Project/blob/main/img/What's%20Changed.png)](https://github.com/MadMax1960/Femc-Reloaded-Project/wiki/How-to-Contribute)
+[![How to Contribute](https://github.com/Neptune-NPN013/Femc-Reloaded-Project/blob/main/img/How%20to%20Contribute.png)
+
 
 ![Overview](https://github.com/Neptune-NPN013/Femc-Reloaded-Project/blob/main/img/Overview.png)
 
-
-This is still a wip
+The FeMC Reload Project is a mod for Persona 3 Reload (2024), which aims to bring over elements of the female protagonist from Persona 3 Portable (2009). The original goal of this mod was to replace visuals (models, art, UI, animations etc.). Most of these elements have now been completed. Further research is currently being done to develop custom events, social links and more, however, these are currently a long way off of being fully implemented. To help us achieve these goals, we are always seeking new contributors, and additional visual assets are also welcome. To find out how you can contribute, go to the [How to Contribute](https://github.com/MadMax1960/Femc-Reloaded-Project/wiki/How-to-Contribute) page.
