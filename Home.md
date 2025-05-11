@@ -4,7 +4,8 @@
 
 ![Section Links (click to view)](https://github.com/Neptune-NPN013/Femc-Reloaded-Project/blob/main/img/Section%20Links%20(Click%20to%20View).png)
 [![How to Contribute](https://github.com/Neptune-NPN013/Femc-Reloaded-Project/blob/main/img/How%20to%20Contribute.png)](https://github.com/MadMax1960/Femc-Reloaded-Project/wiki/How-to-Contribute)
-
+[![What's Changed?](https://github.com/Neptune-NPN013/Femc-Reloaded-Project/blob/main/img/What's%20Changed.png)](https://github.com/MadMax1960/Femc-Reloaded-Project/wiki/What's-Changed%3F)
+[![FAQs](https://github.com/Neptune-NPN013/Femc-Reloaded-Project/blob/main/img/FAQs.png)](https://github.com/MadMax1960/Femc-Reloaded-Project/wiki/FAQs)
 
 ![Overview](https://github.com/Neptune-NPN013/Femc-Reloaded-Project/blob/main/img/Overview.png)
 
