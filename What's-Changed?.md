@@ -10,7 +10,7 @@ Custom animations are currently underway. There are about 500 animations that we
 **Cutscenes**
 Persona 3 Reload consists of 3D and 2D animated cutscenes.
 A majority of the 3D cutscenes are pre-rendered, meaning they are just video files—which makes it extremely difficult to replace them. Persona 3 Reload’s files contain some of the visuals from these cutscenes (such as camera data and visual effects) which makes it technically possible to recreate these cutscenes from scratch, and the bulk of the work would be to reanimate the characters. This is currently not a priority due to our resources, but it is possible.
-2D animated cutscenes will be handled by the sister team, Kotone Cutscenes Project. Work on the cutscenes has not started at this time due to the female protagonist’s design still being finalised and tied up.
+2D animated cutscenes will be handled by the sister team, Kotone Cutscenes Project. Work on the cutscenes has not started at this time due to the female protagonist’s design still being finalised and tidied up.
 
 **Localization**
 The mod is currently fully supported in English and Spanish versions of the base game. Some progress has been made on localizing the mod into other languages. If you would like to help localize the mod into one of the other languages supported by Persona 3 Reload, please join our Discord server and check out pinned messages in the #text-assets channel to learn how you can help.
