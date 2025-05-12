@@ -16,6 +16,7 @@ Physics only work because of pure luck that Yukari's animation blueprint works. 
 No. We have a hard ethical stance against AI and frankly, we don't need it. We are better than AI.
 
 **How to help**
+
 If you would like to draw and contribute art for the mod, create an outfit for FeMC to wear, or compose music for the mod, please check out the [How to Contribute](https://github.com/MadMax1960/Femc-Reloaded-Project/wiki/How-to-Contribute) page for how and what can be put in the game. We strive to include all contributions as additional options in the mod!
 
 You can help by translating the mod into different languages! Please check out the threads in #text-assets in our [Discord](https://discord.gg/femc).
