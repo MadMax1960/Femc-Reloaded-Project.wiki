@@ -1,6 +1,6 @@
 # Contributions
 
-We get a lot of questions about contributions in the server. Just to get things instantly out of the way in case you didn't read the description we take **all** contributions! It's possible to do options, which is what we do! The only things that might not be included in the main mod is something like P3P's opening upscaled because it's 300mb. This also might put a limit at some 3D options due to bloating the mod, but obviously we will help out in the Discord and will link your addon in the FeMC config app when it's set up! 
+We get a lot of questions about contributions in the server. Just to get things instantly out of the way in case you didn't read the description we take **all** contributions! It's possible to do options, which is what we do! The only things that might not be included in the main mod is something like P3P's opening upscaled because it's 300mb. This also might put a limit at some 3D options due to bloating the mod, but obviously we will help out in the Discord and will link your addon in the Femc config app when it's set up! 
 
 For inspiration and reference images, Please check out all the work people have made so far [here](https://github.com/MadMax1960/Femc-Reloaded-Raw-Files/tree/master/Femc-Reloaded-Raw-Files)
 
