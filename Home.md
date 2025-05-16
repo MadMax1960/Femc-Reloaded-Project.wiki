@@ -1,4 +1,4 @@
-![Banner image for the Persona 3 FeMC Reload Project Wiki](https://github.com/MadMax1960/Femc-Reloaded-Wiki-Pics/blob/main/Headings%26Banners/Wiki_Banner.gif)
+![Banner image for the Persona 3 FeMC Reload Project Wiki](https://github.com/Neptune-NPN013/Femc-Reloaded-Wiki-Pics/blob/main/Headings%26Banners/Wiki_Banner.gif)
 
 ![Welcome to the FeMC Reload Project wiki!](https://github.com/MadMax1960/Femc-Reloaded-Wiki-Pics/blob/main/Headings%26Banners/Welcome%20to%20the%20FeMC%20Reload%20Project%20Wiki.png)
 
